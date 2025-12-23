@@ -1,0 +1,12 @@
+# 数据文件
+data/
+outputs/
+*.xls
+*.xlsx
+*.csv
+*.png
+*.jpg
+
+# 其他
+.DS_Store
+Thumbs.db
