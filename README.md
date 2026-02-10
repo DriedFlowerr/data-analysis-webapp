@@ -1,21 +1,19 @@
-# 交互式新冠疫情数据分析平台
+# CSV Explorer (Streamlit)
 
-## 🎯 项目简介
-一个基于Streamlit构建的Web应用，允许用户上传数据，并通过交互式图表可视化分析新冠疫情趋势。
+一个基于 Streamlit 的 CSV 可视化工具：上传 CSV 后即可预览数据、查看基本统计，并绘制常见图表。
 
-## ✨ 主要功能
-- **数据上传**：支持CSV、Excel格式
-- **交互式可视化**：提供折线图、柱状图等多种图表类型
-- **趋势分析**：自动计算关键指标（如增长率）
+## 功能
+- CSV 上传（可选分隔符/编码）
+- 数据预览与字段信息
+- 数值列统计（`describe`）
+- 日期列检测与时间序列折线图
+- 柱状图 / 直方图 / 散点图（含颜色分组）
 
-## 🚀 快速开始
-### 本地运行
-1. 克隆仓库：`git clone https://github.com/你的用户名/仓库名.git`
-2. 安装依赖：`pip install -r requirements.txt`
-3. 启动应用：`streamlit run src/app.py`
+## 环境要求
+- Python 3.8+
+- 依赖：`streamlit`, `pandas`, `plotly`
 
-### 在线体验
-**点击这里访问在线版本**：[https://xxx.streamlit.app](你的部署链接)
+
 
 
 
