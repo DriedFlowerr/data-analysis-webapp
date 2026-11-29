@@ -1,5 +1,5 @@
-streamlit>=1.28.0
-pandas>=2.0.0
-matplotlib>=3.7.0
-openpyxl  
-plotly  
+streamlit>=1.45,<2
+pandas>=2.2,<3
+duckdb>=1.4,<2
+openpyxl>=3.1.5,<4
+plotly>=5.24,<7
